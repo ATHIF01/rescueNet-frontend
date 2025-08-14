@@ -1,0 +1,104 @@
+/* General Styling */
+h3 {
+    color: #333;
+    font-size: 2rem;
+  }
+  
+  .card-body {
+    padding: 1.5rem;
+  }
+  
+  .card-title {
+    font-weight: bold;
+  }
+  
+  .card-footer {
+    text-align: right;
+  }
+  
+  /* Services Section */
+  #services .card {
+    margin-bottom: 20px;
+  }
+  
+  #services .card-body {
+    text-align: center;
+  }
+  
+  #services .card-title {
+    color: #333;
+    font-size: 1.25rem;
+  }
+  
+  /* About Section */
+  #about img {
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+  
+  /* Reviews Section */
+  #reviews .card {
+    margin-bottom: 20px;
+  }
+  
+  #reviews .card-body {
+    text-align: center;
+  }
+  
+  #reviews .card-title {
+    color: #333;
+    font-size: 1.25rem;
+  }
+  
+  #reviews .card-text {
+    font-style: italic;
+    color: #555;
+  }
+  
+  /* Contact Form Section */
+  #contact form {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+  }
+  
+  #contact form .form-control {
+    margin-bottom: 10px;
+  }
+  .card::after {
+    content: none !important;
+    display: none !important;
+  }
+  .card::before,
+.card::after,
+.card-title::before,
+.card-title::after {
+  content: none !important;
+}
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    #services .card-body {
+      padding: 1rem;
+    }
+  
+    #reviews .card-body {
+      padding: 1rem;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    h3 {
+      font-size: 1.5rem;
+    }
+  
+    #services .card-body {
+      padding: 0.8rem;
+    }
+  
+    #reviews .card-body {
+      padding: 0.8rem;
+    }
+  }
+  

@@ -1,0 +1,273 @@
+/* Donation Summary Styles */
+.donation-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  /* Header Styles */
+  h2 {
+    color: #5e35b1;
+    font-weight: 700;
+    border-bottom: 2px solid #7e57c2;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+    position: relative;
+  }
+  
+  h2::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 80px;
+    height: 4px;
+    background-color: #5e35b1;
+  }
+  
+  h4 {
+    color: #7e57c2;
+    font-weight: 600;
+    padding-left: 5px;
+    border-left: 4px solid #7e57c2;
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+  
+  /* Summary Cards Styles */
+  .card {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    height: 100%;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+  }
+  
+  .card-body {
+    padding: 1.75rem;
+    background: linear-gradient(145deg, #f8f9fa 0%, #e9ecef 100%);
+  }
+  
+  .card-title {
+    color: #5e35b1;
+    font-weight: 600;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  
+  .card h4 {
+    color: #333;
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0;
+    padding: 0;
+    border: none;
+  }
+  
+  /* Custom card styles for different donation types */
+  .row:first-of-type .col-md-4:nth-child(1) .card {
+    border-bottom: 4px solid #5e35b1;
+  }
+  
+  .row:first-of-type .col-md-4:nth-child(1) .card h4 {
+    color: #5e35b1;
+  }
+  
+  .row:first-of-type .col-md-4:nth-child(2) .card {
+    border-bottom: 4px solid #e53935;
+  }
+  
+  .row:first-of-type .col-md-4:nth-child(2) .card h4 {
+    color: #e53935;
+  }
+  
+  .row:first-of-type .col-md-4:nth-child(3) .card {
+    border-bottom: 4px solid #43a047;
+  }
+  
+  .row:first-of-type .col-md-4:nth-child(3) .card h4 {
+    color: #43a047;
+  }
+  
+  /* Table Styles */
+  .table {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border: none;
+  }
+  
+  .table thead th {
+    background-color: #7e57c2;
+    color: white;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    padding: 12px 15px;
+    vertical-align: middle;
+    border: none;
+  }
+  
+  .table tbody td {
+    padding: 12px 15px;
+    vertical-align: middle;
+    border-color: #e0e0e0;
+    font-size: 0.95rem;
+  }
+  
+  /* Zebra striping with custom colors */
+  .table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(126, 87, 194, 0.05);
+  }
+  
+  .table tbody tr:hover {
+    background-color: rgba(126, 87, 194, 0.08);
+  }
+  
+  /* Donation type indicators */
+  td:nth-child(3) {
+    font-weight: 500;
+  }
+  
+  /* Financial donation */
+  tr td:nth-child(3):contains("Financial") {
+    color: #5e35b1;
+  }
+  
+  /* Blood donation */
+  tr td:nth-child(3):contains("Blood") {
+    color: #e53935;
+  }
+  
+  /* Supplies donation */
+  tr td:nth-child(3):contains("Supplies") {
+    color: #43a047;
+  }
+  
+  /* Responsive styles */
+  @media (max-width: 768px) {
+    .row:first-of-type {
+      margin-bottom: 0 !important;
+    }
+    
+    .col-md-4 {
+      margin-bottom: 20px;
+    }
+    
+    .table thead th {
+      padding: 10px;
+      font-size: 0.8rem;
+    }
+    
+    .table tbody td {
+      padding: 10px;
+      font-size: 0.85rem;
+    }
+    
+    .card h4 {
+      font-size: 1.75rem;
+    }
+  }
+  
+  /* Animation for summary cards */
+  @keyframes scaleIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+  }
+  
+  .row:first-of-type .card {
+    animation: scaleIn 0.5s ease-out forwards;
+  }
+  
+  .row:first-of-type .col-md-4:nth-child(2) .card {
+    animation-delay: 0.1s;
+  }
+  
+  .row:first-of-type .col-md-4:nth-child(3) .card {
+    animation-delay: 0.2s;
+  }
+  
+  /* Custom badge styles for donation status */
+  .badge {
+    padding: 5px 10px;
+    border-radius: 12px;
+    font-weight: 500;
+    font-size: 0.75rem;
+  }
+  
+  .badge-success {
+    background-color: #43a047;
+    color: white;
+  }
+  
+  .badge-primary {
+    background-color: #5e35b1;
+    color: white;
+  }
+  
+  .badge-danger {
+    background-color: #e53935;
+    color: white;
+  }
+  
+  /* Date formatting */
+  td:nth-child(5) {
+    white-space: nowrap;
+  }
+  
+  /* Donation amount highlighting */
+  td:nth-child(4) {
+    font-weight: 600;
+  }
+  
+  /* Enhanced visual indicators */
+  .financial-icon::before { content: '💰'; margin-right: 5px; }
+  .blood-icon::before { content: '🩸'; margin-right: 5px; }
+  .supplies-icon::before { content: '📦'; margin-right: 5px; }
+  
+  /* Total footer row */
+  .table tfoot td {
+    background-color: #f5f5f5;
+    font-weight: 600;
+  }
+  
+  /* Donation progress bar */
+  .donation-progress {
+    height: 8px;
+    border-radius: 4px;
+    background-color: #e0e0e0;
+    margin-top: 5px;
+  }
+  
+  .donation-progress-bar {
+    height: 100%;
+    border-radius: 4px;
+    background: linear-gradient(90deg, #7e57c2 0%, #5e35b1 100%);
+  }
+  
+  /* Print-friendly styles */
+  @media print {
+    .card {
+      box-shadow: none;
+      border: 1px solid #ddd;
+    }
+    
+    .table {
+      box-shadow: none;
+      border: 1px solid #ddd;
+    }
+    
+    .table thead th {
+      background-color: #f5f5f5;
+      color: #333;
+    }
+  }

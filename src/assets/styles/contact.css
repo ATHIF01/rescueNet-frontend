@@ -1,0 +1,222 @@
+/* ContactUs Styles for ResqueNet */
+
+.contact-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    font-family: 'Arial', sans-serif;
+    color: #2c3e50;
+  }
+  
+  /* Hero Section */
+  .contact-header {
+    background-color: #9c9292;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    margin-bottom: 40px;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.85), rgba(241, 204, 19, 0.85)), url('/api/placeholder/1200/400');
+    background-size: cover;
+    background-position: center;
+  }
+  
+  .contact-heading h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    font-weight: 700;
+  }
+  
+  .contact-heading p {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+  }
+  
+  .contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 40px;
+    margin-bottom: 60px;
+  }
+  
+  /* Contact Info Styles */
+  .contact-info {
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  }
+  
+  .contact-info-item {
+    display: flex;
+    margin-bottom: 25px;
+  }
+  
+  .contact-info-item:last-child {
+    margin-bottom: 0;
+  }
+  
+  .contact-icon {
+    flex: 0 0 50px;
+    height: 50px;
+    background-color: rgba(231, 76, 60, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    font-size: 20px;
+  }
+  
+  .contact-text h3 {
+    color: #2c3e50;
+    font-size: 18px;
+    margin: 0 0 5px 0;
+  }
+  
+  .contact-text p {
+    color: #7f8c8d;
+    margin: 0 0 5px 0;
+    font-size: 14px;
+  }
+  
+  /* Contact Form Styles */
+  .contact-form-container {
+    background-color: white;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  }
+  
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  
+  label {
+    display: block;
+    margin-bottom: 6px;
+    color: #2c3e50;
+    font-weight: bold;
+    font-size: 14px;
+  }
+  
+  input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #2c3e50;
+    background-color: #f8f9fa;
+    transition: border-color 0.3s, box-shadow 0.3s;
+  }
+  
+  input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #e74c3c;
+    box-shadow: 0 0 0 2px rgba(231, 76, 60, 0.2);
+  }
+  
+  .submit-button {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+  }
+  
+  .submit-button:hover {
+    background-color: #c0392b;
+  }
+  
+  /* Success Message */
+  .form-success-message {
+    text-align: center;
+    padding: 40px 20px;
+  }
+  
+  .form-success-message h3 {
+    color: #27ae60;
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+  
+  .form-success-message p {
+    color: #7f8c8d;
+    font-size: 16px;
+  }
+  
+  /* Map Section */
+  .contact-map {
+    margin-top: 40px;
+  }
+  
+  .contact-map h3 {
+    color: #2c3e50;
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  .map-placeholder {
+    border-radius: 10px;
+    overflow: hidden;
+    height: 300px;
+  }
+  
+  .map-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  /* Responsive Adjustments */
+  @media (max-width: 768px) {
+    .contact-content {
+      grid-template-columns: 1fr;
+    }
+    
+    .form-row {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+    
+    .contact-heading {
+      font-size: 28px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .contact-icon {
+      flex: 0 0 40px;
+      height: 40px;
+      font-size: 16px;
+    }
+    
+    .contact-container {
+      padding: 40px 15px;
+    }
+    
+    .contact-form-container, 
+    .contact-info {
+      padding: 20px;
+    }
+  }

@@ -1,0 +1,232 @@
+/* Services Page Styling */
+.services-page {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+  }
+  
+  /* Hero Section */
+  .service-hero {
+    background: linear-gradient(135deg, #0b4f6c 0%, #01579b 100%);
+    color: white;
+    padding: 80px 0;
+    margin-bottom: 50px;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .service-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ffffff' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+    opacity: 0.6;
+  }
+  
+  .service-hero h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  }
+  
+  .service-hero p {
+    font-size: 1.3rem;
+    max-width: 700px;
+    margin: 0 auto;
+    opacity: 0.9;
+  }
+  
+  /* Services Intro */
+  .services-intro {
+    padding: 20px 0 40px;
+  }
+  
+  .services-intro h2 {
+    color: #01579b;
+    position: relative;
+    display: inline-block;
+    margin-bottom: 25px;
+  }
+  
+  .services-intro h2::after {
+    content: '';
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: #ff5722;
+    margin: 15px auto 0;
+    border-radius: 2px;
+  }
+  
+  .services-main {
+    padding-bottom: 60px;
+  }
+  
+  /* Service Cards */
+  .service-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+  }
+  
+  .service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+  }
+  
+  .service-card .card-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #eaeaea;
+    padding: 15px 20px;
+  }
+  
+  .service-icon {
+    font-size: 1.8rem;
+    color: #01579b;
+  }
+  
+  .urgency-badge {
+    font-size: 0.8rem;
+    padding: 5px 10px;
+    border-radius: 15px;
+  }
+  
+  .service-card .card-title {
+    color: #01579b;
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+  
+  .service-card .card-text {
+    color: #555;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+  
+  .service-card .card-footer {
+    background-color: white;
+    border-top: 1px solid #eaeaea;
+    padding: 15px 20px;
+  }
+  
+  /* Feature Tags */
+  .features-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+  
+  .feature-tag {
+    background-color: #e3f2fd;
+    color: #01579b;
+    font-size: 0.85rem;
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-weight: 500;
+  }
+  
+  /* Buttons */
+  .service-button {
+    background-color: #01579b;
+    border: none;
+    padding: 8px 20px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+  }
+  
+  .service-button:hover {
+    background-color: #003b6a;
+    transform: scale(1.05);
+  }
+  
+  /* CTA Section */
+  .cta-section {
+    background: linear-gradient(to right, #ff7043, #ff5722);
+    color: white;
+    border-radius: 15px;
+    margin-top: 50px;
+  }
+  
+  .cta-section h3 {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+  }
+  
+  .cta-section p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+  }
+  
+  .cta-section .btn-danger {
+    background-color: white;
+    border: none;
+    color: #ff5722;
+    font-weight: 600;
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+  }
+  
+  .cta-section .btn-danger:hover {
+    background-color: #f5f5f5;
+    transform: scale(1.05);
+  }
+  
+  /* Responsive Adjustments */
+  @media (max-width: 992px) {
+    .service-hero h1 {
+      font-size: 2.5rem;
+    }
+    
+    .service-hero p {
+      font-size: 1.1rem;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .service-hero {
+      padding: 60px 0;
+    }
+    
+    .service-hero h1 {
+      font-size: 2rem;
+    }
+    
+    .services-intro h2 {
+      font-size: 1.8rem;
+    }
+    
+    .service-card .card-title {
+      font-size: 1.2rem;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .service-hero {
+      padding: 40px 0;
+    }
+    
+    .service-hero h1 {
+      font-size: 1.8rem;
+    }
+    
+    .service-card {
+      margin-bottom: 20px;
+    }
+    
+    .cta-section h3 {
+      font-size: 1.5rem;
+    }
+  }

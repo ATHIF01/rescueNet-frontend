@@ -1,0 +1,32 @@
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+    width: 100%; /* Ensures full-width image */
+    border-radius: 8px;
+  }
+  
+  /* Optional styling for the Carousel controls */
+  .carousel .carousel-control-prev-icon, .carousel .carousel-control-next-icon {
+    background-color: #000;
+  }
+  
+  .carousel .carousel-indicators li {
+    background-color: #FFD700; /* Adjust indicator color */
+  }
+  
+  /* For the status badge */
+  .badge {
+    font-size: 1rem;
+    padding: 10px;
+  }
+  
+  /* Ensures the text stays legible over images */
+  .carousel-item h4, .carousel-item p {
+    color: white;
+  }
+  
+  /* Adding a shadow effect to the entire carousel */
+  .carousel {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  }
+  

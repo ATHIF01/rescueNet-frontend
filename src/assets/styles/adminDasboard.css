@@ -1,0 +1,271 @@
+/* Admin Dashboard Styles */
+
+/* General Dashboard Styles */
+.admin-dashboard {
+    background-color: #f5f7fa;
+    min-height: 100vh;
+  }
+  
+  .dashboard-container {
+    min-height: calc(100vh - 120px); /* Adjust based on header/footer height */
+  }
+  
+  .welcome-title {
+    color: #2c3e50;
+    font-size: 28px;
+    margin-bottom: 25px !important;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+    display: inline-block;
+  }
+  
+  .section-title {
+    color: #2c3e50;
+    font-size: 22px;
+    border-left: 4px solid #3498db;
+    padding-left: 12px;
+    margin-bottom: 20px;
+  }
+  
+  /* Sidebar Styles */
+  .sidebar {
+    background-color: #2c3e50;
+    height: 100%;
+    min-height: calc(100vh - 120px);
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .sidebar-nav {
+    padding: 0;
+    list-style: none;
+  }
+  
+  .sidebar-link {
+    display: block;
+    color: #ecf0f1;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-left: 4px solid transparent;
+    transition: all 0.3s ease;
+  }
+  
+  .sidebar-link:hover, .sidebar-link.active {
+    background-color: #34495e;
+    border-left: 4px solid #3498db;
+    color: #fff;
+  }
+  
+  .sidebar-icon {
+    margin-right: 10px;
+    width: 20px;
+    text-align: center;
+  }
+  
+  /* Card Styles */
+  .stat-card {
+    border-radius: 8px;
+    border: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+  }
+  
+  .stat-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .stat-number {
+    font-size: 32px;
+    font-weight: 600;
+    margin-top: 10px;
+  }
+  
+  .card {
+    border-radius: 8px;
+    border: none;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    margin-bottom: 20px;
+  }
+  
+  .activity-card, .system-card, .donation-card {
+    height: 100%;
+    transition: all 0.3s ease;
+  }
+  
+  .activity-card:hover, .system-card:hover, .donation-card:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  }
+  
+  .card-header, .activity-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #e9ecef;
+    font-weight: 600;
+    color: #2c3e50;
+    padding: 12px 20px;
+  }
+  
+  /* Activity List Styles */
+  .activity-item {
+    padding: 10px 5px;
+    border-bottom: 1px solid #f1f1f1;
+  }
+  
+  .activity-item:last-child {
+    border-bottom: none;
+  }
+  
+  .activity-status {
+    font-size: 20px;
+    vertical-align: middle;
+  }
+  
+  .activity-status.pending, .status-indicator.pending {
+    color: #f39c12;
+  }
+  
+  .activity-status.approved, .status-indicator.online {
+    color: #2ecc71;
+  }
+  
+  .activity-status.under-review {
+    color: #3498db;
+  }
+  
+  .activity-status.rejected, .status-indicator.offline {
+    color: #e74c3c;
+  }
+  
+  .status-indicator.warning {
+    color: #f39c12;
+  }
+  
+  .volunteer-location {
+    background-color: #3498db;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  
+  /* Donation Summary Styles */
+  .donation-amount {
+    font-size: 24px;
+    font-weight: 600;
+    color: #3498db;
+    margin: 10px 0;
+  }
+  
+  .donation-donors {
+    color: #7f8c8d;
+    font-size: 14px;
+  }
+  
+  .donation-card {
+    background-color: white;
+    border-top: 4px solid #3498db;
+  }
+  
+  /* System Status Styles */
+  .system-card {
+    padding: 10px;
+  }
+  
+  .status-indicator {
+    font-size: 24px;
+    margin-right: 10px;
+  }
+  
+  /* Responsive Styles */
+  @media (max-width: 768px) {
+    .sidebar {
+      min-height: auto;
+    }
+    
+    .stat-number {
+      font-size: 24px;
+    }
+    
+    .welcome-title {
+      font-size: 24px;
+    }
+  }
+  
+  /* Additional Styles for Detailed Dashboard */
+  .disaster-severity {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 4px;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 5px;
+  }
+  
+  .disaster-severity.high {
+    background-color: #f39c12;
+  }
+  
+  .disaster-severity.critical {
+    background-color: #e74c3c;
+  }
+  
+  .disaster-severity.medium {
+    background-color: #3498db;
+  }
+  
+  .disaster-severity.low {
+    background-color: #2ecc71;
+  }
+  
+  .btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.75rem;
+  }
+  
+  /* Button styles */
+  .btn-outline-primary {
+    color: #3498db;
+    border-color: #3498db;
+  }
+  
+  .btn-outline-primary:hover {
+    background-color: #3498db;
+    color: white;
+  }
+  
+  .btn-success {
+    background-color: #2ecc71;
+    border-color: #2ecc71;
+  }
+  
+  .btn-danger {
+    background-color: #e74c3c;
+    border-color: #e74c3c;
+  }
+  
+  /* Status styles for volunteer requests */
+  .status {
+    display: inline-block;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    color: white;
+  }
+  
+  .status.pending {
+    background-color: #f39c12;
+  }
+  
+  .status.approved {
+    background-color: #2ecc71;
+  }
+  
+  .status.under-review {
+    background-color: #3498db;
+  }
+  
+  .status.rejected {
+    background-color: #e74c3c;
+  }
+  

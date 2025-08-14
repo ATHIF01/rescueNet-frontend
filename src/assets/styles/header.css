@@ -1,0 +1,11 @@
+.nav-link:hover {
+    color: #000 !important;
+    border-bottom: 2px solid black;
+    transition: 0.3s ease;
+  }
+  
+  .navbar-brand {
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+  }
+  

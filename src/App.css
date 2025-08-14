@@ -1,0 +1,13 @@
+/* Add this to App.css */
+.container {
+  max-width: 500px;
+}
+
+button {
+  background-color: #FFD700;
+  border: none;
+}
+
+button:hover {
+  background-color: #f1c40f;
+}

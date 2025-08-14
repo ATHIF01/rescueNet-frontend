@@ -1,0 +1,148 @@
+/* reportdisaster.css */
+
+/* Full screen container */
+.disaster-fullscreen {
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background-color: #f8f9fa;
+}
+
+/* Left side image */
+.disaster-image {
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 20px;
+  
+}
+
+/* Image inside */
+.disaster-img {
+  width: 100%;
+  height: auto;
+  max-height: 90%;
+  object-fit: contain;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Form box */
+.disaster-report-box {
+  width: 100%;
+  max-width: 800px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+/* Report title */
+.report-title {
+  color: #2c3e50;
+  font-weight: 700;
+  font-size: 32px;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid #4a90e2;
+  padding-bottom: 15px;
+}
+
+/* Enhanced form labels */
+.form-label-enhanced {
+  color: #2c3e50;
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+/* Input fields */
+.disaster-input {
+  border-radius: 10px;
+  padding: 12px 15px;
+  border: 1px solid #e0e0e0;
+  transition: all 0.3s;
+  font-size: 16px;
+  background-color: #f9f9f9;
+}
+
+/* Input focus effect */
+.disaster-input:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 15px rgba(74, 144, 226, 0.2);
+  background-color: #ffffff;
+}
+
+/* Disaster Button */
+.disaster-button {
+  background-color: #4a90e2;
+  color: white;
+  font-weight: 600;
+  font-size: 18px;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(50, 50, 93, 0.11), 0 1px 3px rgba(0, 0, 0, 0.08);
+  letter-spacing: 0.5px;
+}
+
+/* Disaster Button hover */
+.disaster-button:hover {
+  background-color: #3a7bc8;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 14px rgba(50, 50, 93, 0.1), 0 3px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Disaster Button active */
+.disaster-button:active {
+  transform: translateY(1px);
+}
+
+/* Success message */
+.success-message {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 15px;
+  border-radius: 10px;
+  border-left: 5px solid #28a745;
+  text-align: center;
+}
+
+.success-message h5 {
+  font-weight: 600;
+  color: #155724;
+}
+
+/* File input styling */
+input[type="file"].form-control-lg {
+  padding: 10px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+}
+
+/* Responsive for mobile */
+@media (max-width: 992px) {
+  .disaster-report-box {
+    max-width: 90%;
+    padding: 20px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .disaster-image {
+    display: none;
+  }
+  
+  .disaster-report-box {
+    max-width: 90%;
+    margin: auto;
+    padding: 15px !important;
+  }
+  
+  .report-title {
+    font-size: 24px;
+  }
+}

@@ -1,0 +1,157 @@
+/* Disaster Alert System - Main Styles */
+
+/* Base layout and typography */
+.admin-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  h2 {
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 1.5rem;
+  }
+  
+  h4 {
+    font-weight: 600;
+    color: #444;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  /* Alert form card */
+  .alert-form-card {
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    margin-bottom: 2rem;
+    border: 1px solid #dee2e6;
+  }
+  
+  .form-label {
+    font-weight: 500;
+    color: #212529;
+  }
+  
+  .form-control:focus, 
+  .form-select:focus {
+    border-color: #ffc107;
+    box-shadow: 0 0 0 0.25rem rgba(255, 193, 7, 0.25);
+  }
+  
+  /* Alert type styles */
+  .btn-warning {
+    background-color: #ffc107;
+    border-color: #ffc107;
+    color: #212529;
+    font-weight: 500;
+    padding: 8px 16px;
+    transition: all 0.2s ease;
+  }
+  
+  .btn-warning:hover {
+    background-color: #e0a800;
+    border-color: #d39e00;
+  }
+  
+  /* Alert cards */
+  .alert-card {
+    margin-bottom: 1rem;
+    transition: transform 0.15s ease;
+  }
+  
+  .alert-card:hover {
+    transform: translateY(-2px);
+  }
+  
+  .border-warning {
+    border-width: 1px;
+    border-color: #ffc107 !important;
+  }
+  
+  .border-info {
+    border-width: 1px;
+    border-color: #0dcaf0 !important;
+  }
+  
+  .bg-warning {
+    background-color: #fff3cd !important;
+    color: #856404;
+    font-weight: 600;
+  }
+  
+  .bg-info {
+    background-color: #d1ecf1 !important;
+    color: #0c5460;
+    font-weight: 600;
+  }
+  
+  /* Alert card content */
+  .card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+  
+  .card-text {
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin-bottom: 1rem;
+  }
+  
+  /* Action buttons */
+  .btn-outline-danger {
+    padding: 4px 10px;
+    font-size: 0.875rem;
+  }
+  
+  .btn-outline-danger:hover {
+    background-color: #dc3545;
+    color: white;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .card-body {
+      padding: 1rem;
+    }
+    
+    h2 {
+      font-size: 1.5rem;
+    }
+    
+    h4 {
+      font-size: 1.25rem;
+    }
+  }
+  
+  /* Post Alert button with bell icon */
+  .post-alert-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .post-alert-btn::after {
+    content: "🔔";
+    font-size: 1.2em;
+  }
+  
+  /* Emergency alert specific styles */
+  .emergency-alert .card-header {
+    background-color: #fff3cd;
+    color: #856404;
+    font-weight: bold;
+  }
+  
+  /* Warning alert specific styles */
+  .warning-alert .card-header {
+    background-color: #fff3cd;
+    color: #856404;
+  }
+  
+  /* Information alert specific styles */
+  .information-alert .card-header {
+    background-color: #d1ecf1;
+    color: #0c5460;
+  }

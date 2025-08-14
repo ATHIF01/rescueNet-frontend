@@ -1,0 +1,66 @@
+/* Full screen container */
+.register-fullscreen {
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+}
+
+/* Left side image container */
+.register-image {
+    background-color: #fff;
+    height: 100%;
+}
+
+.register-img {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain; /* Keep image ratio perfect */
+}
+
+/* Form section */
+.register-box {
+    width: 100%;
+    max-width: 450px; /* Wider box */
+    background-color: #FFD700; /* Yellow background */
+    border-radius: 12px;
+    color: #000;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); /* Soft shadow */
+}
+
+/* Heading style */
+.register-box h3 {
+    color: #000;
+    font-weight: bold;
+}
+
+/* Input fields */
+.register-input {
+    border-radius: 8px;
+    padding: 12px;
+}
+
+/* Register button */
+.register-button {
+    background-color: #000;
+    color: #FFD700;
+    font-weight: bold;
+    border: none;
+    padding: 10px 0;
+    font-size: 16px;
+}
+
+.register-button:hover {
+    background-color: #333;
+}
+
+/* Responsive for mobile screens */
+@media (max-width: 768px) {
+    .register-image {
+        display: none; /* Hide image on mobile */
+    }
+
+    .register-box {
+        max-width: 90%;
+        margin: auto;
+    }
+}

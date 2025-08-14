@@ -1,0 +1,391 @@
+/* AboutUs Styles for ResqueNet */
+
+.about-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    font-family: 'Arial', sans-serif;
+    color: #2c3e50;
+  }
+  
+  /* Hero Section */
+  .about-hero {
+    background-color: #000000;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    margin-bottom: 40px;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background-image: linear-gradient(rgba(30, 27, 27, 0.85), rgba(231, 76, 60, 0.85)), url('/api/placeholder/1200/400');
+    background-size: cover;
+    background-position: center;
+  }
+  
+  .about-hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    font-weight: 700;
+  }
+  
+  .about-hero p {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+  }
+  
+  /* Tabs Navigation */
+  .about-tabs {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+  }
+  
+  .about-tabs button {
+    background: none;
+    border: none;
+    padding: 12px 25px;
+    margin: 0 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    color: #7f8c8d;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s ease;
+  }
+  
+  .about-tabs button:hover {
+    color: #e74c3c;
+  }
+  
+  .about-tabs button.active {
+    color: #e74c3c;
+    border-bottom-color: #e74c3c;
+  }
+  
+  /* Mission Section */
+  .about-mission {
+    padding: 20px;
+  }
+  
+  .mission-statement {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    color: #34495e;
+    border-left: 4px solid #e74c3c;
+    padding-left: 20px;
+  }
+  
+  .mission-values {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+  }
+  
+  .value-item {
+    background-color: #f8f9fa;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+  }
+  
+  .value-item:hover {
+    transform: translateY(-5px);
+  }
+  
+  .value-icon {
+    font-size: 30px;
+    margin-bottom: 15px;
+  }
+  
+  .value-item h3 {
+    margin: 0 0 10px 0;
+    color: #2c3e50;
+    font-size: 18px;
+  }
+  
+  .value-item p {
+    margin: 0;
+    color: #7f8c8d;
+    line-height: 1.5;
+  }
+  
+  .mission-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    background-color: #e74c3c;
+    padding: 40px;
+    border-radius: 8px;
+    margin-top: 40px;
+    color: white;
+    text-align: center;
+  }
+  
+  .stat-item {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .stat-number {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+  
+  .stat-label {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  
+  /* Story Section */
+  .story-intro {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    color: #34495e;
+  }
+  
+  .timeline {
+    position: relative;
+    padding: 20px 0;
+  }
+  
+  .timeline:before {
+    content: '';
+    position: absolute;
+    height: 100%;
+    width: 4px;
+    background: #e0e0e0;
+    left: 50px;
+    top: 0;
+  }
+  
+  .timeline-item {
+    display: flex;
+    margin-bottom: 30px;
+  }
+  
+  .timeline-marker {
+    width: 100px;
+    flex-shrink: 0;
+    position: relative;
+  }
+  
+  .timeline-year {
+    background-color: #e74c3c;
+    color: white;
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    position: relative;
+    z-index: 2;
+  }
+  
+  .timeline-content {
+    padding-left: 20px;
+  }
+  
+  .timeline-content h3 {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+    color: #2c3e50;
+  }
+  
+  .timeline-content p {
+    margin: 0;
+    color: #7f8c8d;
+    line-height: 1.5;
+  }
+  
+  /* Team Section */
+  .team-intro {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    color: #34495e;
+    text-align: center;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+  }
+  
+  .team-member {
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+  }
+  
+  .team-member:hover {
+    transform: translateY(-5px);
+  }
+  
+  .member-image img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+  }
+  
+  .member-info {
+    padding: 20px;
+  }
+  
+  .member-info h3 {
+    margin: 0 0 5px 0;
+    font-size: 18px;
+    color: #2c3e50;
+  }
+  
+  .member-info h4 {
+    margin: 0 0 15px 0;
+    font-size: 14px;
+    color: #e74c3c;
+    font-weight: 600;
+  }
+  
+  .member-info p {
+    margin: 0;
+    color: #7f8c8d;
+    line-height: 1.5;
+    font-size: 14px;
+  }
+  
+  .join-team {
+    text-align: center;
+    padding: 40px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    margin-top: 30px;
+  }
+  
+  .join-team h3 {
+    margin: 0 0 15px 0;
+    color: #2c3e50;
+  }
+  
+  .join-team p {
+    margin: 0 0 20px 0;
+    color: #7f8c8d;
+  }
+  
+  .join-button {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .join-button:hover {
+    background-color: #c0392b;
+  }
+  
+  /* Partners Section */
+  .about-partners {
+    margin: 60px 0;
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+  }
+  
+  .about-partners h2 {
+    margin: 0 0 10px 0;
+    color: #2c3e50;
+  }
+  
+  .about-partners p {
+    margin: 0 0 30px 0;
+    color: #7f8c8d;
+  }
+  
+  .partners-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+  
+  .partner-logo {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  }
+  
+  .partner-logo img {
+    max-width: 100%;
+    height: auto;
+  }
+  
+  /* Responsive Adjustments */
+  @media (max-width: 768px) {
+    .about-hero {
+      padding: 60px 20px;
+    }
+    
+    .about-hero h1 {
+      font-size: 32px;
+    }
+    
+    .about-tabs button {
+      padding: 10px 15px;
+      font-size: 14px;
+    }
+    
+    .mission-values {
+      grid-template-columns: 1fr;
+    }
+    
+    .mission-stats {
+      grid-template-columns: 1fr 1fr;
+      padding: 30px;
+    }
+    
+    .timeline:before {
+      left: 30px;
+    }
+    
+    .timeline-marker {
+      width: 70px;
+    }
+    
+    .team-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .about-tabs {
+      flex-direction: column;
+    }
+    
+    .about-tabs button {
+      margin: 5px 0;
+    }
+    
+    .mission-stats {
+      grid-template-columns: 1fr;
+    }
+  }

@@ -1,0 +1,136 @@
+/* General Styles */
+.donation-card {
+    height: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.donation-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.donation-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.donation-btn {
+    width: 100%;
+    padding: 0.75rem 0;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.card-title {
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.card-text {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #555;
+}
+
+/* Form Section Styles */
+.form-section-title {
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid #dee2e6;
+    color: #dc3545;
+    font-weight: 600;
+}
+
+/* Donate Money Specific Styles */
+.donate-money-card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.amount-option {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.amount-option:hover {
+    background-color: #e9ecef;
+}
+
+.amount-option.selected {
+    background-color: #dc3545;
+    color: white;
+}
+
+.qr-code-img {
+    max-width: 200px;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+}
+
+.card-payment-form {
+    background-color: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 10px;
+}
+
+.paypal-btn {
+    padding: 0.75rem 2rem;
+    font-size: 1.1rem;
+}
+
+/* Donate Blood Specific Styles */
+.donate-blood-card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.blood-donation-info {
+    background-color: #f8f9fa;
+    border-left: 4px solid #0dcaf0;
+}
+
+/* Donate Supplies Specific Styles */
+.donate-supplies-card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.supplies-info {
+    background-color: #f8f9fa;
+    border-left: 4px solid #0dcaf0;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .donation-icon {
+        font-size: 2rem;
+    }
+
+    .card-title {
+        font-size: 1.2rem;
+    }
+
+    .card-text {
+        font-size: 0.9rem;
+    }
+}
